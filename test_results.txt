@@ -1,0 +1,11 @@
+test_export (test_stocksmart.Tests.test_export) ... ok
+test_insufficient_stock (test_stocksmart.Tests.test_insufficient_stock) ... ok
+test_invalid_target (test_stocksmart.Tests.test_invalid_target) ... ok
+test_persistence (test_stocksmart.Tests.test_persistence) ... ok
+test_sale (test_stocksmart.Tests.test_sale) ... ok
+test_shipment_clears_alert (test_stocksmart.Tests.test_shipment_clears_alert) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK
